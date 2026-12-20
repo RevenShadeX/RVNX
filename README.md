@@ -4,7 +4,7 @@ Personal developer portfolio built with plain HTML, CSS, and JavaScript and depl
 
 ## Overview
 
-This repository contains the public portfolio of **Thisara Sagara / RevenShadeX**. It presents development work, technical skills, cybersecurity interests, and professional contact information.
+This repository contains the public portfolio of **RevenShadeX**. It presents development work, technical skills, cybersecurity interests, and professional contact information.
 
 ## Technologies
 
@@ -34,7 +34,6 @@ revenshadex.github.io/
 │   │   ├── background/
 │   │   └── skills/
 │   └── docs/
-│       └── Thisara_Sagara_CV.pdf
 ├── docs/
 │   └── ABOUT.md
 ├── archive/
@@ -47,8 +46,8 @@ revenshadex.github.io/
 
 ## Pages
 
-- **Home** — introduction, role animation, project link, and CV download.
-- **About** — personal introduction and development/cybersecurity interests.
+- **Home** — introduction, role animation, and project links.
+- **About** — introduction and development/cybersecurity interests.
 - **Skills** — technical skills and technologies.
 
 ## Deployment
@@ -57,4 +56,4 @@ The website is deployed directly from the `main` branch using GitHub Pages. No b
 
 ## Author
 
-**Thisara Sagara** — RevenShadeX
+**RevenShadeX**
